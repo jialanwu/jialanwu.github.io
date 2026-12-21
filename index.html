@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jialan Wu 「吴佳澜」</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Jialan Wu <span lang="zh-Hans">「吴佳澜」</span></h1>
+      <div class="profile">
+        <div class="portrait">
+          <img class="photo" src="jialan-wu.jpg" alt="Jialan Wu" width="1279" height="1706">
+          <nav aria-label="Profile links">
+            <a href="mailto:wujialan2006@gmail.com">Email</a> |
+            <a href="https://github.com/kk-wjl">GitHub</a> |
+            <a href="https://www.linkedin.com/in/jialan-wu-30a104341/">LinkedIn</a><br>
+            <a href="https://x.com/kfortuan?s=11">X</a> |
+            <a href="https://www.instagram.com/kk.wjl/">Instagram</a>
+          </nav>
+        </div>
+        <div class="bio">
+          <p>I am a junior student in Computer Science at the <a href="https://umich.edu/">University of Michigan, Ann Arbor</a>. I expect to graduate in 2028.</p>
+          <p>I currently work as a research assistant in the <a href="https://arm.robotics.umich.edu/">ARM Lab</a> under the guidance of <a href="https://berenson.robotics.umich.edu/">Professor Dmitry Berenson</a>. Previously, I worked on motion generation for humanoid robots at <a href="https://www.cuhk.edu.hk/english/index.html">The Chinese University of Hong Kong</a> under the supervision of <a href="https://www.cse.cuhk.edu.hk/people/faculty/yunhui-liu/">Professor Yunhui Liu</a>.</p>
+          <p><strong>Goal</strong> &nbsp; Use AI to improve how people live and work in both the digital and physical worlds.</p>
+          <p><strong>Research Interests</strong> &nbsp; Robot Learning, Agentic AI, Reinforcement Learning</p>
+          <p>Email &nbsp; <a href="mailto:wujialan2006@gmail.com">wujialan2006@gmail.com</a></p>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>News</h2>
+      <ul class="news">
+        <!-- Duplicate a list item for each update, newest first. -->
+        <li>[01/2027] I plan to compete in <a href="https://roboticsfirstexam.com/apply/">Robotics’ First Exam</a> in San Francisco.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Publications</h2>
+      <!-- Duplicate the article for each paper. -->
+      <article>
+        <video class="preview" src="depo-dishrack.mp4" muted loop playsinline controls
+               aria-label="DEPO demonstration of a robot loading a dish rack">
+          <a href="https://um-arm-lab.github.io/DEPO/#results">Watch the DEPO demo</a>
+        </video>
+        <script>
+          if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            document.querySelector('video.preview').autoplay = true;
+          }
+        </script>
+        <div class="description">
+          <h3><a href="https://arxiv.org/abs/2612.15351">Efficient Real-World RL Post-Training in OOD Environments</a></h3>
+          <p>Fan Yang*, Ziqian Wang*, <strong>Jialan Wu</strong>, Dmitry Berenson <small>(* equal contribution)</small></p>
+          <p><em>arXiv preprint</em>, 2026</p>
+          <div class="resources">
+            <a href="https://um-arm-lab.github.io/DEPO/">DEPO project page</a> |
+            <a href="https://arxiv.org/pdf/2612.15351">PDF</a> |
+            <a href="https://arxiv.org/abs/2612.15351">arXiv</a> |
+            <details>
+              <summary>Summary</summary>
+              <p>DEPO uses robot demonstrations to learn which actions to take, what will happen next, and how promising each outcome is. These predictions guide exploration when the robot encounters a new setup, without requiring new demonstrations.</p>
+            </details> |
+            <details>
+              <summary>BibTeX</summary>
+              <pre>@article{yang2026depo,
+  title = {Efficient Real-World {RL} Post-Training in {OOD} Environments},
+  author = {Yang, Fan and Wang, Ziqian and Wu, Jialan and Berenson, Dmitry},
+  journal = {arXiv preprint arXiv:2612.15351},
+  year = {2026}
+}</pre>
+            </details>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section hidden>
+      <h2>Projects</h2>
+      <article>
+        <div class="preview placeholder">[Project preview]</div>
+        <div class="description">
+          <h3>[Project title]</h3>
+          <p>[Brief project description]</p>
+          <div class="resources"><span>webpage</span> | <span>code</span></div>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
