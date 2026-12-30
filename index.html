@@ -50,11 +50,6 @@
                aria-label="DEPO demonstration of a robot loading a dish rack">
           <a href="https://um-arm-lab.github.io/DEPO/#results">Watch the DEPO demo</a>
         </video>
-        <script>
-          if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-            document.querySelector('video.preview').autoplay = true;
-          }
-        </script>
         <div class="description">
           <h3><a href="https://arxiv.org/abs/2612.15351">Efficient Real-World RL Post-Training in OOD Environments</a></h3>
           <p>Fan Yang, Ziqian Wang, <strong>Jialan Wu</strong>, Dmitry Berenson</p>
@@ -81,17 +76,36 @@
       </article>
     </section>
 
-    <section hidden>
-      <h2>Projects</h2>
-      <article>
-        <div class="preview placeholder">[Project preview]</div>
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+      <article id="g1-snowboard">
+        <video class="preview" src="g1-snowboard.mp4" poster="g1-snowboard.jpg"
+               muted loop playsinline controls preload="metadata"
+               aria-label="G1 performs a double frontflip, a frontside 360 with a board touch, and a double backflip in MuJoCo">
+          <a href="g1-snowboard.mp4">Watch the G1 Snowboard demo</a>
+        </video>
         <div class="description">
-          <h3>[Project title]</h3>
-          <p>[Brief project description]</p>
-          <div class="resources"><span>webpage</span> | <span>code</span></div>
+          <h3><a href="https://github.com/kk-wjl/g1-snowboard">G1 Snowboard in MuJoCo</a></h3>
+          <p>I used a coding agent to write and tune Python policies that let a simulated Unitree G1 spin, touch its board, and land double flips. The policies control 29 joints at 500 Hz using elapsed time, joint angles, and joint velocities.</p>
+          <div class="resources">
+            <a href="https://github.com/kk-wjl/g1-snowboard">GitHub</a> |
+            <a href="g1-snowboard.mp4">Demo</a> |
+            <a href="https://github.com/kk-wjl/g1-snowboard#measure-success-under-perturbations">Benchmark</a> |
+            <details>
+              <summary>Results</summary>
+              <p>I tested four flips on 12 new slopes between 38° and 40° at 16 m/s. The fixed policies passed 16 of 48 trials. When I supplied the slope angle and interpolated between three calibrated settings, they passed 34 of 48.</p>
+            </details>
+          </div>
         </div>
       </article>
     </section>
   </main>
+  <script>
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('video.preview').forEach(video => {
+        video.autoplay = true;
+      });
+    }
+  </script>
 </body>
 </html>
