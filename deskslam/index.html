@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DeskSLAM · RGB-D reconstruction</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<div id="loading" role="status">
+  <p>Loading the 3D replay…</p>
+  <a href="../deskslam.mp4">Watch the video</a>
+</div>
+<header>
+ <div class="word"><svg viewBox="0 0 34 36" width="33" height="35" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M2 10 17 2 32 10 17 18Z" fill="#63f0c3" fill-opacity=".28"/><path d="M2 17 17 25 32 17M2 24 17 32 32 24M17 18V32"/></svg>DeskSLAM</div>
+ <div class="sub">RGB-D reconstruction</div>
+ <nav><button id="scene" aria-pressed="true">3D map</button><button id="inspect">Loop inspector</button></nav>
+ <a class="dataset" href="credits.txt" title="Dataset and credits">TUM RGB-D <span>/</span> <b id="seq">fr1 · desk</b></a>
+</header>
+<main>
+<section id="stage">
+ <canvas id="floor"></canvas><canvas id="cloud"></canvas><canvas id="overlay"></canvas>
+ <div id="toolbar"><div><div class="over" id="mapLabel">Fused point cloud</div><strong id="pointCount"></strong></div>
+ <div class="actions"><button id="color">RGB</button><button id="top">Top view</button><button id="reset" title="Reset view" aria-label="Reset view"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10a9 9 0 1 1 2 8M3 3v7h7"/></svg></button></div></div>
+ <div id="legend"><button id="slam" aria-pressed="true"><i></i>Optimized</button><button id="odom" aria-pressed="true"><i></i>Odometry</button><button id="ref" aria-pressed="false"><i></i>Reference</button></div>
+ <div id="hint">Drag to orbit &nbsp; · &nbsp; Scroll to zoom</div>
+ <div id="notice" hidden>WebGL 2 is unavailable. <a href="../deskslam.mp4">Watch the video</a> instead.</div>
+ <div id="inspectPane" hidden><div class="over">Geometric verification</div><div class="loopTitle"><h1 id="pairTitle"></h1><span><button id="prev" aria-label="Previous loop">←</button><button id="next" aria-label="Next loop">→</button></span></div>
+ <canvas id="pair"></canvas><div class="pairDetails"><span id="pairStats"></span><span id="pairError"></span></div>
+ <div id="pairFoot">Correspondences shown are a subset of geometric inliers.</div></div>
+</section>
+<aside>
+<div class="sensor"><div class="row"><div class="over">Sensor view</div><div class="choice"><button aria-pressed="true" id="rgb">RGB</button><button id="depth">Depth</button></div></div>
+<div class="photo"><canvas id="camera" width="640" height="480"></canvas><span id="frame"></span></div>
+<div class="kpis"><div><span>Frame inliers</span><strong id="nin"></strong></div><div><span>Median error</span><strong id="px"></strong></div><div><span>Loops</span><strong id="loops"></strong></div></div></div>
+<div class="accuracy"><div class="row"><div class="over">Trajectory error</div><span class="micro">cm</span></div>
+<canvas id="chart"></canvas>
+<div class="row score"><span>Full run</span><span>ATE RMSE</span></div>
+<div class="row method"><span><i class="dash"></i>Odometry</span><b id="od"></b></div>
+<div class="row method"><span><i class="blue"></i>Local graph</span><b id="lo"></b></div>
+<div class="row method win"><span><i></i>With loop closure</span><b id="sl"></b></div>
+</div>
+</aside>
+</main>
+<footer>
+<button id="play" aria-label="Play"></button>
+<div id="time"></div>
+<div id="scrub"><input id="seek" type="range" min="0" value="0" aria-label="Replay frame"><div id="marks"></div></div>
+<button id="speed" aria-label="Playback speed">1×</button>
+<button id="jump" title="Jump to the next verified loop"><svg width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2"><path d="M18 7.5a8 8 0 1 0 1 8M18 2v6h-6"/></svg>Next loop</button>
+</footer>
+</body></html>

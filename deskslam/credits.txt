@@ -1,0 +1,11 @@
+DeskSLAM | Interactive RGB-D replay
+Interactive replay: https://jialanwu.github.io/deskslam/
+Source code and evaluation: https://github.com/kk-wjl/DeskSLAM
+
+Data: TUM RGB-D benchmark, Freiburg 1 Desk
+J. Sturm et al., A Benchmark for the Evaluation of RGB-D SLAM Systems, IROS 2012.
+https://cvg.cit.tum.de/data/datasets/rgbd-dataset
+Data license: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Adaptations: sampled and resized RGB-D frames, fused point clouds, estimated
+trajectories, matched features and aligned error plots.

@@ -73,18 +73,48 @@
 
     <section id="projects" aria-labelledby="projects-heading">
       <h2 id="projects-heading">Projects</h2>
+      <article id="dexmirror">
+        <video class="preview" src="dexmirror.mp4" poster="dexmirror.jpg"
+               width="640" height="400" muted loop playsinline controls preload="metadata"
+               aria-label="A simulated Allegro Hand follows a sequence of hand poses in DexMirror">
+          <a href="https://kk-wjl.github.io/DexMirror/">Try DexMirror in your browser</a>
+        </video>
+        <div class="description">
+          <h3><a href="https://github.com/kk-wjl/DexMirror">DexMirror – Real-Time Vision-Based Dexterous Hand Teleoperation</a></h3>
+          <p>DexMirror tracks 21 hand landmarks from a single RGB webcam using MediaPipe. Damped least-squares IK maps them to a 16-DOF Allegro Hand in MuJoCo with joint limits and fingertip pinch constraints.</p>
+          <div class="resources">
+            <a href="https://github.com/kk-wjl/DexMirror" aria-label="DexMirror code">Code</a> |
+            <a href="https://kk-wjl.github.io/DexMirror/" aria-label="DexMirror live webcam demo">Demo</a>
+          </div>
+        </div>
+      </article>
       <article id="g1-snowboard">
         <video class="preview" src="g1-snowboard.mp4" poster="g1-snowboard.jpg"
-               muted loop playsinline controls preload="metadata"
+               width="640" height="416" muted loop playsinline controls preload="metadata"
                aria-label="G1 performs a double frontflip, a frontside 360 with a board touch, and a double backflip in MuJoCo">
           <a href="g1-snowboard.mp4">Watch the G1 Snowboard demo</a>
         </video>
         <div class="description">
-          <h3><a href="https://github.com/kk-wjl/g1-snowboard">G1 Snowboard in MuJoCo</a></h3>
-          <p>GPT-6.3 Astra used Heuristic Learning to teach a simulated Unitree G1 to land 10 snowboard tricks in 13 minutes. The Python policies control 29 joints at 500 Hz.</p>
+          <h3><a href="https://github.com/kk-wjl/g1-snowboard">G1 Snowboard – Humanoid Whole-Body Control in MuJoCo</a></h3>
+          <p>Using heuristic policy search with GPT-6.3 Astra, I taught a simulated 29-DoF Unitree G1 to land 10 snowboard tricks in 13 minutes. A 500 Hz joint-space PD controller tracks the target poses.</p>
           <div class="resources">
-            <a href="https://github.com/kk-wjl/g1-snowboard">GitHub</a> |
-            <a href="g1-snowboard.mp4">Demo</a>
+            <a href="https://github.com/kk-wjl/g1-snowboard" aria-label="G1 Snowboard code">Code</a> |
+            <a href="g1-snowboard.mp4" aria-label="G1 Snowboard video demo">Demo</a>
+          </div>
+        </div>
+      </article>
+      <article id="deskslam">
+        <video class="preview" src="deskslam.mp4" poster="deskslam.jpg"
+               width="640" height="382" muted loop playsinline controls preload="metadata"
+               aria-label="DeskSLAM reconstructs a desk from RGB-D frames and verifies a loop closure">
+          <a href="deskslam/">Explore the DeskSLAM reconstruction</a>
+        </video>
+        <div class="description">
+          <h3><a href="https://github.com/kk-wjl/DeskSLAM">DeskSLAM – RGB-D Visual SLAM and 3D Reconstruction</a></h3>
+          <p>DeskSLAM combines RootSIFT and PnP-RANSAC odometry with voxel-based point cloud fusion. VLAD-based loop closure and SE(3) pose graph optimization reduced ATE RMSE by 54.3% over frame-to-frame odometry on <a href="deskslam/credits.txt">TUM fr1/desk</a>.</p>
+          <div class="resources">
+            <a href="https://github.com/kk-wjl/DeskSLAM" aria-label="DeskSLAM code">Code</a> |
+            <a href="deskslam/" aria-label="DeskSLAM interactive 3D demo">Demo</a>
           </div>
         </div>
       </article>

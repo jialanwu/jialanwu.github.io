@@ -75,7 +75,7 @@ section::before {
 }
 .news { margin: 16px 0; padding-left: 40px; }
 article { grid-template-columns: 33% 67%; }
-.preview { margin: 15px auto; width: calc(100% - 30px); border-radius: 6px; }
+.preview { margin: 15px auto; width: calc(100% - 30px); height: auto; border-radius: 6px; }
 .description { padding: 15px; min-width: 0; }
 .description:only-child { grid-column: 1 / -1; min-width: 0; }
 .resources { margin-top: 16px; }
